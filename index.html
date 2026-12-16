@@ -3,32 +3,32 @@
 <meta name="claude:search" content="Каталог библиотеки творческого пространства с фотографией обложки каждой книги. Гость ищет книгу по названию или категории и читает краткое описание. Вверху правила: как взять книгу домой у администратора. Бордовое оформление с лошадкой, похоже на иллюстрированный библиотечный каталог.">
 <link href="https://fonts.googleapis.com/css2?family=Forum&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#F7EFE6,#24090D);--ink:light-dark(#2B1216,#F7ECEE);--mut:light-dark(#7A5D62,#CDB3B8);--card:light-dark(#fff,#33121A);--line:light-dark(#E6D3C9,#4A2229);--bord:#7A1F27;--pink:#E9A9C4}
+:root{color-scheme:light dark;--bg:light-dark(#F7EFE6,#24090D);--ink:light-dark(#2B1216,#F7ECEE);--mut:light-dark(#7A5D62,#CDB3B8);--card:light-dark(#fff,#33121A);--line:light-dark(#E6D3C9,#4A2229);--bord:#752027;--blue:#BCD0EA;--pink:#E9A9C4}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,"DejaVu Sans",sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Forum,Georgia,serif;font-weight:400;line-height:1.1;margin:0}
 .band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
-header{background:#792026 radial-gradient(circle at 85% 30%,rgba(233,169,196,.18),transparent 55%);color:#FBEFEA;padding-bottom:0;position:relative}
-header::after,footer::before{content:"";position:absolute;left:0;right:0;height:22px;background:radial-gradient(circle at 22px 0,#792026 21px,transparent 22px) 0 0/44px 22px repeat-x}
-header::after{bottom:-21px;z-index:2}footer{position:relative}footer::before{top:-21px;transform:scaleY(-1)}
-.eyebrow{font:600 13px Manrope,sans-serif!important;letter-spacing:.22em;text-transform:uppercase;color:var(--pink)!important;margin:18px 0 0!important}
+header{background:linear-gradient(90deg,rgba(117,32,39,.92),rgba(117,32,39,.55) 60%,rgba(117,32,39,.2)),url(pattern.jpg) center/cover #752027;color:#FBEFEA;padding-bottom:0;position:relative}
+header::after,footer::before{content:"";position:absolute;left:0;right:0;height:12px;background:radial-gradient(circle at 11px 0,#752027 10.5px,transparent 11.5px) 0 0/44px 12px repeat-x}
+header::after{bottom:-11px;z-index:2}header{padding-bottom:18px!important}header::before{content:"";position:absolute;left:0;right:0;bottom:0;height:18px;z-index:2;background:repeating-linear-gradient(90deg,#752027 0 22px,#fff 22px 44px)}footer{position:relative}footer::before{top:-11px;transform:scaleY(-1)}
+.eyebrow{font:700 14px Manrope,sans-serif!important;letter-spacing:.14em;text-transform:uppercase;color:#F3E3DA!important;margin:0!important}header .t{padding-top:clamp(20px,4vw,60px)}
 header p.sub{font-size:16px;color:#E9C3CC;margin-top:10px}
-.kicker{margin:0 0 6px;font:600 13px Manrope,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:light-dark(#B0566F,#E9A9C4)}
-.head{text-align:center;margin-bottom:22px}.head h2{font-size:clamp(30px,4vw,44px);color:light-dark(var(--bord),#F3C9D6)}
+.kicker{margin:0 0 8px;font:700 13px Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:light-dark(#B0566F,#E9A9C4)}
+.head{text-align:center;margin-bottom:22px}.head h2{text-transform:uppercase;font-size:clamp(28px,4vw,44px);color:light-dark(var(--bord),#F3C9D6)}
 header .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:end}
 header .t{padding-bottom:clamp(28px,4vw,56px)}
 .brand{font:400 clamp(44px,8vw,96px)/1 Forum,Georgia,serif;letter-spacing:.06em;color:#F6EBDD}
-header h1{font-size:clamp(28px,4vw,44px);margin-top:10px;color:#F6EBDD}
+header h1{font-size:clamp(46px,7vw,92px);margin-top:14px;color:#F6EBDD;text-transform:uppercase;letter-spacing:.01em;line-height:1}
 header p{font-size:18px;max-width:30em;margin:16px 0 0;color:#F3D9DF}
 header img.logo{display:block;width:100%;max-width:640px;margin:0 0 6px -2%;-webkit-mask-image:linear-gradient(transparent,#000 30%,#000 70%,transparent);mask-image:linear-gradient(transparent,#000 30%,#000 70%,transparent)}header img.horse{display:block;width:100%;max-width:360px;margin:0 0 -8px auto;position:relative;z-index:3;filter:drop-shadow(0 18px 24px rgba(0,0,0,.35))}
 .how{background:var(--card);border-bottom:1px solid var(--line);padding-top:clamp(48px,6vw,80px)}.how .wrap{max-width:1040px}.how .kicker,.how h2{text-align:center}
-.how h2{font-size:clamp(28px,3.4vw,38px);color:light-dark(var(--bord),#F3C9D6);margin-bottom:22px}
+.how h2{text-transform:uppercase;font-size:clamp(28px,3.4vw,40px);color:light-dark(var(--bord),#F3C9D6);margin-bottom:22px}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px 30px;list-style:none;padding:0;margin:0;counter-reset:s}
-.steps li{counter-increment:s;padding-left:50px;position:relative}
-.steps li::before{content:counter(s,upper-roman);position:absolute;left:0;top:-4px;width:38px;height:38px;border-radius:50%;background:var(--bord);color:#F6EBDD;font:17px/38px Forum,serif;text-align:center;box-shadow:0 0 0 3px var(--card),0 0 0 4px var(--bord)}
+.steps li{counter-increment:s;padding-left:58px;position:relative}
+.steps li::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:-6px;font:40px/1 Forum,serif;color:light-dark(var(--bord),#F3C9D6)}
 .steps b{display:block;font:400 22px/1.2 Forum,Georgia,serif;color:light-dark(var(--bord),#F3C9D6);margin-bottom:2px}
-.note{margin:30px auto 0;max-width:640px;text-align:center;border-left:0!important;padding:14px 18px;border-radius:12px;background:light-dark(#FBE6EE,#4A1F2C);border-left:4px solid var(--pink)}
+.note{margin:30px auto 0;max-width:640px;text-align:center;border-left:0!important;background:light-dark(#E3ECF7,#2C3446)!important;padding:14px 18px;border-radius:12px;background:light-dark(#FBE6EE,#4A1F2C);border-left:4px solid var(--pink)}
 .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;margin-bottom:28px}
 #q{flex:1 1 240px;font:16px Manrope,sans-serif;padding:12px 18px;border-radius:24px;border:2px solid var(--line);background:var(--card);color:var(--ink);min-height:46px}
 #q:focus,.chip:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
@@ -43,7 +43,7 @@ header img.logo{display:block;width:100%;max-width:640px;margin:0 0 6px -2%;-web
 .card h3{font-size:23px;margin-bottom:4px;color:light-dark(var(--bord),#F3C9D6)}
 .au{margin:0;color:var(--mut);font-weight:600;font-size:15px}.d{margin:8px 0 10px;font-size:15px}.inv{margin:auto 0 0;font-size:13px;color:var(--mut)}
 #none{display:none;color:var(--mut)}
-footer{background:#792026;color:#F3D9DF;font-size:15px;text-align:center;margin-top:30px;padding-top:56px!important}footer b{font:400 34px Forum,serif;letter-spacing:.12em;color:#F6EBDD;display:block;margin-bottom:6px}
+footer{background:linear-gradient(rgba(117,32,39,.6),rgba(117,32,39,.6)),url(pattern.jpg) center/cover #752027;color:#F3E3DA;font-size:17px;text-align:center;margin-top:30px;padding-top:64px!important;padding-bottom:56px!important}footer h2{font-size:clamp(30px,5vw,52px);text-transform:uppercase;color:#F6EBDD}footer p{max-width:30em;margin:16px auto 0;letter-spacing:.04em}footer .pill{display:inline-block;margin-top:28px;padding:16px 40px;border-radius:40px;background:var(--blue);color:#4A2A3A;font:700 14px Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}footer .pill:focus-visible{outline:3px solid #fff;outline-offset:3px}footer .small{font-size:13px;opacity:.75;margin-top:28px}
 @media(max-width:700px){header .wrap{grid-template-columns:1fr 120px}header img.horse{max-width:140px}}
 @media print{header::after,footer::before{display:none}@page{size:A4;margin:10mm}body{background:#fff;color:#2B1216;font-size:11.5px}.tools{display:none}
 header,footer,.steps li::before,.note,.chip{-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -52,10 +52,10 @@ header,footer,.steps li::before,.note,.chip{-webkit-print-color-adjust:exact;pri
 .grid{grid-template-columns:repeat(4,1fr);gap:8px}.card{background:#fff;border-color:#e3d3d0}.pic{height:118px;padding:8px}.pic img{max-height:102px}.pic img{box-shadow:0 3px 6px rgba(60,20,25,.25)}
 .txt{padding:7px 9px 8px}.card h3{font-size:14px;color:#7A1F27}.d,.au{font-size:10.5px;line-height:1.35}.d{margin:3px 0 5px}.meta,.inv{font-size:9px}.meta{margin:0 0 3px}}
 </style></head><body>
-<header class="band"><div class="wrap"><div class="t"><img class="logo" src="logo.jpg" alt="MANÈGE"><h1>Библиотека</h1>
-<p class="eyebrow">Творческое пространство</p><p>Здесь живут истории, которые хочется читать вместе: сказки и повести для детей, романы для взрослых, книги для родителей и педагогов.</p></div>
+<header class="band"><div class="wrap"><div class="t"><p class="eyebrow">MANÈGE · Нячанг</p><h1>Библиотека<br>MANÈGE</h1>
+<p>Здесь живут истории, которые хочется читать вместе. Каждый найдёт книгу по душе: сказки и повести для детей, романы для взрослых, книги для родителей и педагогов.</p></div>
 <img class="horse" src="horse.png" alt="Лошадка MANÈGE"></div></header>
-<section class="band how"><div class="wrap"><p class="kicker">✦ Библиотека MANÈGE ✦</p><h2>Как взять книгу домой</h2><ol class="steps">
+<section class="band how"><div class="wrap"><p class="kicker">✦ MANÈGE · Библиотека ✦</p><h2>Как взять книгу домой</h2><ol class="steps">
 <li><b>Выберите книгу</b>Загляните на полку или полистайте каталог ниже. Можно устроиться поудобнее и почитать прямо у нас, а потом книга вернётся на свою полку и будет ждать следующего читателя.</li>
 <li><b>Загляните к администратору</b>Мы запишем книгу на ваше имя. Понадобятся только имя и номер телефона, это займёт минуту.</li>
 <li><b>Две недели на чтение</b>Книга будет с вами 14 дней. Незадолго до срока мы мягко напомним о ней, а если захочется дочитать не спеша, с радостью продлим.</li>
@@ -64,7 +64,7 @@ header,footer,.steps li::before,.note,.chip{-webkit-print-color-adjust:exact;pri
 <li><b>С заботой о книгах</b>Пожалуйста, обращайтесь с книгами бережно: так они дольше будут радовать других читателей. В дорогу их удобно брать в сумке или пакете.</li>
 </ol><p class="note">Если с книгой что-то случилось, не переживайте. Просто расскажите нам, и вместе мы найдём решение.</p></div></section>
 <main class="band"><div class="wrap">
-<div class="head"><p class="kicker">✦ Каталог ✦</p><h2>Что почитать</h2></div>
+<div class="head"><p class="kicker">✦ MANÈGE · Каталог ✦</p><h2>Что почитать сегодня?</h2></div>
 <div class="tools"><input id="q" type="search" placeholder="Название или автор" aria-label="Поиск по каталогу">
 <button class="chip" data-f="" aria-pressed="true">Все книги</button><button class="chip" data-f="kids">Детям</button><button class="chip" data-f="adult">Взрослым</button><button class="chip" data-f="parents">Родителям и педагогам</button><button class="chip" data-f="learn">Раннее развитие</button></div>
 <div class="grid"><article class="card" data-c="kids" data-s="райя и последний дракон. свет надежды disney"><div class="pic"><img src="covers/001.jpg" alt="Обложка: Райя и последний дракон. Свет надежды" loading="lazy"></div>
@@ -169,7 +169,7 @@ header,footer,.steps li::before,.note,.chip{-webkit-print-color-adjust:exact;pri
 <div class="txt"><p class="meta">Детям · русский</p><h3>Дениска и его друзья</h3><p class="au">Виктор Драгунский</p><p class="d">Рассказы Драгунского о Дениске и его друзьях.</p><p class="inv">№ MNG-099</p></div></article><article class="card" data-c="kids" data-s="hip hop and the master singer "><div class="pic"><img src="covers/100.jpg" alt="Обложка: Hip Hop and the Master Singer" loading="lazy"></div>
 <div class="txt"><p class="meta">Детям · вьетнамский, английский, немецкий</p><h3>Hip Hop and the Master Singer</h3><p class="d">Книжка-картинка на трёх языках.</p><p class="inv">№ MNG-100</p></div></article><article class="card" data-c="parents" data-s="материнская власть елена новоселова"><div class="pic"><img src="covers/101.jpg" alt="Обложка: Материнская власть" loading="lazy"></div>
 <div class="txt"><p class="meta">Родителям и педагогам · русский</p><h3>Материнская власть</h3><p class="au">Елена Новоселова</p><p class="d">Книга психолога о том, как отношения с матерью влияют на жизнь взрослых людей.</p><p class="inv">№ MNG-101</p></div></article></div><p id="none">Такой книги у нас пока нет. Загляните к администратору, и вместе подберём что-то похожее.</p></div></main>
-<footer class="band"><div class="wrap"><b>MANÈGE</b>Театр, импровизация, искусство речи и клуб для родителей.<br>Приятного чтения!</div></footer>
+<footer class="band"><div class="wrap"><h2>Будем рады видеть вас!</h2><p>Выбирайте книгу для себя или ребёнка. А если хочется провести время вместе, читайте всей семьёй прямо у нас.</p><a class="pill" href="https://www.instagram.com/manege.theatre/">Ждём в гости</a><p class="small">MANÈGE · творческое и образовательное пространство в Нячанге</p></div></footer>
 <script>{
 const q=document.getElementById('q'),cards=[...document.querySelectorAll('.card')],chips=[...document.querySelectorAll('.chip')],none=document.getElementById('none');
 let f='';
